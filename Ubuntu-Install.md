@@ -8,11 +8,16 @@ These steps will document how to install Ubuntu to a desktop.
   New virtual machine
   Name it:  
 ![](https://github.com/wallina99/ITC-136/blob/master/name.PNG)
-choose Generation one ( insert snip)
-assign memory   4096 MB,  uncheck USE dynamic memory
-connection EXT
-create virtual hard disk on 20GIG
-Install operation system from image file (use the file above that was copied to the desktop)
+
+* choose Generation one ( insert snip)
+
+* assign memory   4096 MB,  uncheck USE dynamic memory
+
+* connection EXT
+
+* create virtual hard disk on 20GIG
+
+* Install operation system from image file (use the file above that was copied to the desktop)
 
 
   
