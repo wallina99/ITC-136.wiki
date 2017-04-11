@@ -35,7 +35,9 @@ Wait for it to boot up and select 'Install Ubuntu' at this screen:
 ![](https://github.com/wallina99/ITC-136/blob/master/install-Ubuntu.PNG)
 
 Don't check any options on this page:
+![](https://github.com/wallina99/ITC-136/blob/master/preparing-to-install.PNG)
 
+Select 'Erase Disk and install Ibuntu':
 
 
 
