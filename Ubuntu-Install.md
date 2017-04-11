@@ -10,10 +10,11 @@ These steps will document how to install Ubuntu to a desktop.
   1. Set directory (I'm using c:\Users\awallin\Documents
 ![](https://github.com/wallina99/ITC-136/blob/master/name.PNG)
 
-* choose Generation one ( insert snip)
+* Select Generation one, then select 'Next':
+![](https://github.com/wallina99/ITC-136/blob/master/Gen-1.PNG)
 
+* **Assign Memory** - Type in 4096 MB,  uncheck USE dynamic memory, and then select 'Next':
 
-* assign memory   4096 MB,  uncheck USE dynamic memory
 
 * connection EXT
 
