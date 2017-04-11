@@ -39,6 +39,8 @@ Don't check any options on this page:
 
 Select 'Erase Disk and install Ibuntu':
 
+Select Install Now and Continue:
+![](https://github.com/wallina99/ITC-136/blob/master/install-Ubuntu.PNG)
 
 
 
