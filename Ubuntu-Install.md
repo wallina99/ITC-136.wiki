@@ -43,10 +43,12 @@ Select 'Erase Disk and install Ibuntu':
 Select Install Now and Continue:
 ![](https://github.com/wallina99/ITC-136/blob/master/install-Ubuntu.PNG)
 
-Type in location (Los Angeles for us):
+Type in location (Los Angeles for us), and select 'Continue':
+![](https://github.com/wallina99/ITC-136/blob/master/location.PNG)
 
+Select English on next page and Continue
 
-
+Now it will install and display this screen:
 
 
 
