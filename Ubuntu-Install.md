@@ -14,9 +14,10 @@ These steps will document how to install Ubuntu to a desktop.
 ![](https://github.com/wallina99/ITC-136/blob/master/Gen-1.PNG)
 
 * **Assign Memory** - Type in 4096 MB,  uncheck USE dynamic memory, and then select 'Next':
+![](https://github.com/wallina99/ITC-136/blob/master/memory.PNG)
 
+* **Configure/Networking** - select EXT (Internet Connection) and then select 'Next':
 
-* connection EXT
 
 * create virtual hard disk on 20GIG
 
