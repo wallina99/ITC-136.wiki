@@ -30,6 +30,9 @@ Ready to Install will display, select 'Finish':
 
 In Hyper-V, select the new machine, right click on select 'Start':
 
+Wait for it to boot up and select 'Install Ubuntu' at this screen:
+![](https://github.com/wallina99/ITC-136/blob/master/install-Ubuntu.PNG)
+
 
 
 
