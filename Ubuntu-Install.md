@@ -6,7 +6,7 @@ These steps will document how to install Ubuntu to a desktop.
 
 * Open Hyper-V Manager and perform these commands:
   1. New virtual machine
-  Name it:   (I'm using AW-ITC136)  
+  Name it:   (I'm using AW-Ubuntu-136)  
 ![](https://github.com/wallina99/ITC-136/blob/master/name.PNG)
 
 * choose Generation one ( insert snip)
