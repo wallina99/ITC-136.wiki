@@ -24,7 +24,19 @@ SuSE - mainly used in Europe, similar to RedHaT,  OpenSuSE
 
  Android runs linux.   OSX uses BSD  
 
+Windows and Cononicle partnered -  Ubuntu
+Bash, GNU available on windows - 
+Sygwintools
+
+**Package Management**
+1. zipper(SuSE, Open SuSE),     RPM
+1. apt-get (Debian, Ubuntu),    DEB
+1. yum (redhat,Fedora,CentOS),  RPM     
+
+install __________
 
 
+
+ 
 
 
