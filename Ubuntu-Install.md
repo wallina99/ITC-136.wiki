@@ -26,6 +26,10 @@ These steps will document how to install Ubuntu to a desktop.
 ![](https://github.com/wallina99/ITC-136/blob/master/install-operating-system.PNG)
 
 Ready to Install will display, select 'Finish':
+![](https://github.com/wallina99/ITC-136/blob/master/ready-to-install.PNG)
+
+In Hyper-V, select the new machine, right click on select 'Start':
+
 
 
 
