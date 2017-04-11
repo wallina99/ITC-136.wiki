@@ -40,7 +40,8 @@ android, ios, cameras, routers, printers, TVs, refrigerators
 properly configured linux server is more secure than a windows configured one
 to make something secure you need to patch and update, can't always do that with some embedded systems
 
-
+Busybox Botnet Mirai
+[article](https://blog.radware.com/security/2016/10/busybox-botnet-mirai/)
  
 
 
