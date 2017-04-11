@@ -8,7 +8,7 @@ OS  - allows apps to interact with h/w - using drivers, system calls, libraries,
 Applications  
 User Interface
 
-**History of Unix, Linux, and **
+****History of Unix, Linux, and ****
 Unix - Bell Labs - collaborated with Berkley
 BSD - source code diff than unix, but works same way         BSD kernel is diff than Linux kernel - 1993
 Net BSD, Open BSD - security centerred,   BSD Jails - containers  Chrooting - isolating a process     precurses to full-virtual machines.  cant affect other processes.    
