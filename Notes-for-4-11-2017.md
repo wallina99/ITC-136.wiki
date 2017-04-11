@@ -32,9 +32,13 @@ Sygwintools
 1. zipper(SuSE, Open SuSE),     RPM
 1. apt-get (Debian, Ubuntu),    DEB
 1. yum (redhat,Fedora,CentOS),  RPM     
-
 install __________
 
+**Embedded Systems**
+android, ios, cameras, routers, printers, TVs, refrigerators
+
+properly configured linux server is more secure than a windows configured one
+to make something secure you need to patch and update, can't always do that with some embedded systems
 
 
  
