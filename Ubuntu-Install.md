@@ -23,6 +23,10 @@ These steps will document how to install Ubuntu to a desktop.
 ![](https://github.com/wallina99/ITC-136/blob/master/virtual-hard-disk.PNG)
 
 * Install operating system from image file (use the file in Step 1 that was copied to the desktop)
+![](https://github.com/wallina99/ITC-136/blob/master/install-operating-system.PNG)
+
+Ready to Install will display, select 'Finish':
+
 
 
 
