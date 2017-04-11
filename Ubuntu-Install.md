@@ -49,7 +49,11 @@ Type in location (Los Angeles for us), and select 'Continue':
 Select English on next page and Continue
 
 Now it will install and display this screen:
+![](https://github.com/wallina99/ITC-136/blob/master/installing-message.PNG)
 
+After several minutes, you'll get an installation complete message, and a notification to reboot your PC.
+
+You are done!
 
 
 
