@@ -19,10 +19,11 @@ These steps will document how to install Ubuntu to a desktop.
 * **Configure/Networking** - select EXT (Internet Connection) and then select 'Next':
 ![](https://github.com/wallina99/ITC-136/blob/master/config-networking.PNG)
 
-* Connect Virtual HardDisk  - Select 'Create virtual hard disk" and set to 20GB, and then select 'Next':
+* **Connect Virtual HardDisk**  - Select 'Create virtual hard disk" and set to 20GB, and then select 'Next':
+![](https://github.com/wallina99/ITC-136/blob/master/virtual-hard-disk.PNG)
 
+* Install operating system from image file (use the file in Step 1 that was copied to the desktop)
 
-* Install operation system from image file (use the file above that was copied to the desktop)
 
 
   
