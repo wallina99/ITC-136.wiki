@@ -1,3 +1,18 @@
+4/13/2017  
+desktop environments for linux
+windows management system
+X-Windows - Linux
+   different environments   3 most popular: 
+[https://renewablepcs.wordpress.com/about-linux/kde-gnome-or-xfce/](desktop environments)
+The most popular desktop environments in Linux are GNOME, Unity, Cinnamon, MATE, KDE, Xfce, and LXDE
+also one called ratpoison - no mouse
+
+
+
+
+4/11/2017
+
+
 **purpose of an OS**
 
 HW - motherboard, ram, etc...peripherals, monitor keyboard
