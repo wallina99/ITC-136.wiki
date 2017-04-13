@@ -1,5 +1,5 @@
 4/13/2017  
-desktop environments for linux
+**desktop environments for linux**
 windows management system
 X-Windows - Linux
    different environments   3 most popular: 
@@ -7,7 +7,12 @@ X-Windows - Linux
 The most popular desktop environments in Linux are GNOME, Unity, Cinnamon, MATE, KDE, Xfce, and LXDE
 also one called ratpoison - no mouse
 
-
+within ubuntu:   search, pick terminal  
+sudo su
+pwd - it may ask
+whoami 
+apt-get install update
+to install: apt-get install kde-baseapps
 
 
 4/11/2017
