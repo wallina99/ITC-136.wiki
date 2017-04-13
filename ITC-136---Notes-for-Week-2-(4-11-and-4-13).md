@@ -1,4 +1,5 @@
-**4/13/2017**
+**4/13/2017**   
+
 **desktop environments for linux**
 windows management system
 X-Windows - Linux
@@ -17,7 +18,6 @@ to install: apt-get install kde-baseapps
 
 
 **4/11/2017**
-
 
 **purpose of an OS**
 
