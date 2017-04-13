@@ -15,7 +15,9 @@ sudo su
 pwd - it may ask for this and nothing will be visible    
 whoami    
 apt-get install update   
-to install: apt-get install kde-baseapps   
+to install: apt-get install kde-baseapps  
+apt-get install kubuntu-desktop   
+ 
 
 
 **4/11/2017**
