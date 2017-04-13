@@ -1,6 +1,7 @@
 **4/13/2017**   
 
-**desktop environments for linux**
+**desktop environments for linux**   
+
 windows management system
 X-Windows - Linux
    different environments   3 most popular: 
