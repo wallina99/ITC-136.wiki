@@ -1,4 +1,4 @@
-4/13/2017  
+**4/13/2017  **
 **desktop environments for linux**
 windows management system
 X-Windows - Linux
@@ -7,15 +7,16 @@ X-Windows - Linux
 The most popular desktop environments in Linux are GNOME, Unity, Cinnamon, MATE, KDE, Xfce, and LXDE
 also one called ratpoison - no mouse
 
-within ubuntu:   search, pick terminal  
+within ubuntu:   search (upper left ico), and look for 'terminal', and select it  
+type:
 sudo su
-pwd - it may ask
+pwd - it may ask for this and nothing will be visible
 whoami 
 apt-get install update
 to install: apt-get install kde-baseapps
 
 
-4/11/2017
+**4/11/2017**
 
 
 **purpose of an OS**
