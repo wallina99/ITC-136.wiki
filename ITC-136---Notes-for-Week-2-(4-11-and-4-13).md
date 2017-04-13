@@ -17,6 +17,20 @@ whoami
 apt-get install update   
 to install: apt-get install kde-baseapps  
 apt-get install kubuntu-desktop   
+
+an error occurs with the install, so do this to repair it (posted on canvas):
+nevermind...not working, so removing kubuntu-desktop  - troubleshooting in action
+ 
+apt-get remove kubuntu-desktop (do later)
+
+to configure displays and appearance - use GUI system settings
+
+next tuesday will install KDE
+
+Homework: skim ch 2, read ch 3
+do review questions for ch 3
+
+
  
 
 
