@@ -11,7 +11,7 @@ also one called ratpoison - no mouse
 
 within ubuntu:   search (upper left ico), and look for 'terminal', and select it  
 type:
-sudo su
+sudo su   
 pwd - it may ask for this and nothing will be visible
 whoami 
 apt-get install update
