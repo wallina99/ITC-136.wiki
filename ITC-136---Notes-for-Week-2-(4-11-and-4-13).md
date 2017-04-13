@@ -27,6 +27,9 @@ to configure displays and appearance - use GUI system settings
 
 next tuesday will install KDE
 
+apt# search pdf  - find all packages with 'pdf' in them
+
+
 Homework: skim ch 2, read ch 3
 do review questions for ch 3
 
