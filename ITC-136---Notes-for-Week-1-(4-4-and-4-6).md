@@ -52,5 +52,6 @@ wiki - Markdown - we will be using this (within github) to document the install 
 will be using Hyper-V to install Ubuntu     
 install at:   c:/Users/awallin/Documents
 
-A separate page in the wiki will document the steps:       
+A separate page in the wiki will document the steps:   
+[Ubuntu Install page](https://github.com/wallina99/ITC-136/wiki/Ubuntu-Install)    
 
