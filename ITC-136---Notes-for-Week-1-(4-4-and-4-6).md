@@ -34,7 +34,23 @@ created a file in github [lab1.sh](https://github.com/wallina99/ITC-136/blob/mas
 ls - list  
 ls -l   gives more info   
 pwd  - print working directory  
-# prompt means you are in root directory  (usually will get a $ prompt)   
+hash prompt means you are in root directory  (usually will get a $ prompt)   
 whoami   
 cd   change directory   
 cd ..   go up one directory   
+
+
+**4/6 (day 2) **
+
+lecture  - programming types
+C, C++, C#  examples of binaries - compiled code that runs faster
+PHP, Python, Bsh, scripting languages - interpretive, executes line by line, slower   
+
+source - is human readable (the pre-compiled version of the code)  
+mark-up languages - HTML, consists of tage
+wiki - Markdown - we will be using this (within github) to document the install of 1st virtual machine.   
+will be using Hyper-V to install Ubuntu     
+install at:   c:/Users/awallin/Documents
+
+A separate page in the wiki will document the steps:       
+
