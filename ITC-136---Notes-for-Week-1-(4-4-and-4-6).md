@@ -40,7 +40,7 @@ cd   change directory
 cd ..   go up one directory   
 
 
-**4/6 (day 2) **
+**4/6 (day 2)**
 
 lecture  - programming types
 C, C++, C#  examples of binaries - compiled code that runs faster
