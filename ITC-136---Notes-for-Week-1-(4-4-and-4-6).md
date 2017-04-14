@@ -30,7 +30,7 @@ vi - ancient text editor, but still sometimes useful
 !#/bin/sh     echo "this is a blast"    escape, :, wq, enter      cd ~  to get to var/root   
 to run:   sh example.sh
 
-created a file in github to summarize the basic commands of who, where, what, and navigation
+created a file in github [lab1.sh](https://github.com/wallina99/ITC-136/blob/master/lab1.sh) to summarize the basic commands of who, where, what, and navigation
 ls - list  
 ls -l   gives more info   
 pwd  - print working directory  
