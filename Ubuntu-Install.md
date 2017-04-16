@@ -25,32 +25,32 @@ These steps will document how to install Ubuntu to a desktop.
 * Install operating system from image file (use the file in Step 1 that was copied to the desktop)
 ![](https://github.com/wallina99/ITC-136/blob/master/install-operating-system.PNG)
 
-Select 'Finish' to continue:
+* Select 'Finish' to continue:
 ![](https://github.com/wallina99/ITC-136/blob/master/ready-to-install.PNG)
 
-In Hyper-V, select the new machine, right click on select 'Start':
+* In Hyper-V, select the new machine, right click on select 'Start':
 ![](https://github.com/wallina99/ITC-136/blob/master/hyper-v-new-machine.PNG)
 
-Wait for it to boot up and select 'Install Ubuntu' at this screen:
+* Wait for it to boot up and select 'Install Ubuntu' at this screen:
 ![](https://github.com/wallina99/ITC-136/blob/master/install-Ubuntu.PNG)
 
-Don't check any options on this page:
+* Don't check any options on this page:
 ![](https://github.com/wallina99/ITC-136/blob/master/preparing-to-install.PNG)
 
-Select 'Erase Disk and install Ibuntu':
+* Select 'Erase Disk and install Ibuntu':
 ![](https://github.com/wallina99/ITC-136/blob/master/installation-type.PNG)
 
-Type in location (Los Angeles for us), and select 'Continue':
+* Type in location (Los Angeles for us), and select 'Continue':
 ![](https://github.com/wallina99/ITC-136/blob/master/location.PNG)
 
-Select English on next page and Continue
+* Select English on next page and Continue
 
-Now it will install and display this screen:
+* Now it will install and display this screen:
 ![](https://github.com/wallina99/ITC-136/blob/master/installing-message.PNG)
 
-After several minutes, you'll get an installation complete message, and a notification to reboot your PC.
+* After several minutes, you'll get an installation complete message, and a notification to reboot your PC.
 
-You are done!
+# **You are done!**
 
 
 
