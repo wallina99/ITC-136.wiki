@@ -28,6 +28,8 @@ created a LICENSE.txt from from the MIT type of license.
 
 Tesla Company - build electric cars
 startup vs collaboration cultures (silicon valley vs seattle)
+switched to open source on all patents
 
+[patents belong to you](https://www.tesla.com/blog/all-our-patent-are-belong-you)
 
 
