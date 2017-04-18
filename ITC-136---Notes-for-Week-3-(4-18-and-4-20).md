@@ -24,4 +24,4 @@ Creative Commons - allows to share images - example: kittens on skateboards
 what type of product
 created a LICENSE.txt from from the MIT type of license.
 
-
+[license](https://github.com/wallina99/ITC-136/blob/master/LICENSE-1.txt)
