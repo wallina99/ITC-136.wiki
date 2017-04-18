@@ -6,7 +6,9 @@
 
 _This is the homepage for ITC 136_
 
-[[ITC 136 Notes for Week 1 April 4 and 6]]
+[[Week 1 Notes]]  
+[[Week 2 Notes]]  
+[[Week 3 Notes]]  
 
 
  
