@@ -9,4 +9,7 @@
 1. [[Week 3 Notes]]  
 
 
+* [[Ubuntu Install]]
+
+
  
