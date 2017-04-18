@@ -25,3 +25,9 @@ what type of product
 created a LICENSE.txt from from the MIT type of license.
 
 [License](https://github.com/wallina99/ITC-136/blob/master/LICENSE.txt)
+
+Tesla Company - build electric cars
+startup vs collaboration cultures (silicon valley vs seattle)
+
+
+
