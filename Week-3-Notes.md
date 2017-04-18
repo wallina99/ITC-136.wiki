@@ -32,4 +32,11 @@ switched to open source on all patents
 
 [patents belong to you](https://www.tesla.com/blog/all-our-patent-are-belong-you)
 
+Planning for next class:
+file system
+how to control processes
+how to tell what's going on with the computer
+SSH
+
+
 
