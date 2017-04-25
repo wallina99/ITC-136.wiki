@@ -41,6 +41,18 @@ git clone http://github.com/wallina99/ITC-136
 cd ITC-136
 git config user.name "wallina99"
 
+Using Git Hub
+branching
+
+git hub tutorial - on canvas - need to get the link to it thru email  
+github repositories  
+version control system - widely used for open-source projects
+
+for next class - go thru tutorial - and videos git hub for newbies
+
+
+
+
 
 
 
