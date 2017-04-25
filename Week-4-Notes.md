@@ -29,7 +29,15 @@ low level vs high level    low-level closely tied to the H/W. high-level more to
 java - portable, runs in a JVM - Java Virtual Machine  
 
 
+in virtual computer, get to terminal mode  
+sudo su
+password  
 
+install GIT
+apt-get -f install git    
+doesn't work, so remove kde     apt-get remove kde 
+
+git 
 
 
 
