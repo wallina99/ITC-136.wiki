@@ -39,4 +39,36 @@ how to tell what's going on with the computer
 SSH
 
 
+# 4/20 Notes
+
+
+
+### Linux Command Line
+* ps - running processes
+* ps aux - all running system process 
+* ps aux | more - displays PID info and usage for % for all process
+    * VSZ - Virtual Size in kilobytes
+    * TTY - what console it's being displayed on
+    * RSS - real memory size
+* | allows  you too tie multiple utilities together
+* cron - scheduled tasks running things constantly in the background type stuff
+* | grep(space)\<search term\>
+* kill \<pid\>
+* top - displays resources used by a program
+    * swap displays ram memory that is being used by hard drive
+* lsof - list of open files - root is suggested for this taks.
+* man(space)\<command\> - brings up the manual page of a command
+* lsof | less > more - less gives you search options with / and better navigation
+* pstree | less - displays the operations tree 
+* To open a file:
+   * locate it's bin file e.g. whereis libreoffice
+   * /usr/bin/libreoffice& - the ampersand allows terminal use once the file is executed
+
+### Permissions
+
+* Read, Write, Execute d rwx rwx rwx directory, owner, group, everyone.
+* Chmod (new permissions) to change file permission find the right number
+
+
+
 
