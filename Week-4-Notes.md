@@ -1,11 +1,38 @@
+4/20
+linux command line
+
+
+
 **4/25/2017**  
-review of ch 4 - need to turn in review questions   
+will go over this today:
+* review of ch 4 - need to turn in review questions   
 Git Install
 SShd configuration   encrypted protocol    TCP  :22       d mean server side
-replacement for telnet and FTP, SFTP     
-log in shell  
-X forwarding -   
-SCP - easy to use in linux - encrypted file transfer
+replacement for telnet and FTP, SFTP      
+log in shell  - SSH    secure shell
+X forwarding -   GUI runs on one computer, but a user interacts with it on another computer   
+[X fowarding](http://courses.cms.caltech.edu/cs11/misc/xwindows.html) 
+SCP - easy to use in linux - encrypted file transfer  - secure copy
+
+**Review of Ch 4 ** 
+Using Linux Programs 
+RFC  
+compiled vs interpretted languages
+productivity software  - LibreOffice   
+GIMP - similar to photoshop and illustrator  - [GIMP site](https://www.gimp.org/)   
+apt-get  
+dpkg package -   rpm-   
+programming languages - review 
+Perl (interpretted) and Python (also interpretted, but also supports object orientation)
+C vs C++ -  C++ is like C, but has object oriented features  
+low level vs high level    low-level closely tied to the H/W. high-level more to the user   
+java - portable, runs in a JVM - Java Virtual Machine  
+
+
+
+
+
+
 
 
 
