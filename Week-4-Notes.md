@@ -37,7 +37,9 @@ install GIT
 apt-get -f install git    
 doesn't work, so remove kde     apt-get remove kde 
 
-git 
+git clone http://github.com/wallina99/ITC-136
+cd ITC-136
+git config user.name "wallina99"
 
 
 
