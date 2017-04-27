@@ -1,4 +1,16 @@
-4/27
+**4/27**
+
+git and Github videos for Noobs   4 videos 
+gitignore.io was demonstrated
+github desk ap - use this if you don't like the command line
+branches and master path
+poll request
+commenting, confirming merges, sync
+last video- github with command line
+cloned a repo, made changes, created a new branch, 
+
+git on 
+git configuration
 
 
 
