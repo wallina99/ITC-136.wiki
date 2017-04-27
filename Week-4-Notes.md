@@ -18,6 +18,8 @@ cd .git
 
 configure email address   git config
 
+can edit on github outside of the virtual machine and do a getfetch to pull it back down to the virtual machine
+
 
 
 **4/25/2017**  
