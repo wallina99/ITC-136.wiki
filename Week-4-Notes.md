@@ -11,7 +11,7 @@ cloned a repo, made changes, created a new branch,
 
 git on 
 git configuration
-
+[git hub config](https://help.github.com/articles/setting-your-username-in-git/)
 
 
 
