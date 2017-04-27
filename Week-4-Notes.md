@@ -12,6 +12,11 @@ cloned a repo, made changes, created a new branch,
 git on 
 git configuration
 [git hub config](https://help.github.com/articles/setting-your-username-in-git/)
+git clone (url from github repository)
+ls - ltra       will see a file called .git
+cd .git
+
+configure email address   git config
 
 
 
