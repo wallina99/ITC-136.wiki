@@ -17,7 +17,30 @@ write scripts do automate tasks ....such as add user
 [GitHub tutorial](https://guides.github.com/activities/hello-world/)
 
 
+configure ssh server
+nic-instruction edited this page 12 seconds ago · 1 revision
+ Pages 3
+Home
+configure ssh server
+Ubuntu Install
+Clone this wiki locally
 
+
+https://github.com/nic-instruction/ITC-136.wiki.git
+ Clone in Desktop
+apt-get install vim
+apt-get install openssh-server
+ls -ltra
+vim sshd_config 
+  cp sshd_config sshd_config.orig
+**cd /etc/ssh**    needed to add this step
+  vim sshd_config
+   pwd
+   ls -l
+ 
+  diff sshd_config sshd_config.orig
+
+  ls -ltra
 
 
 
