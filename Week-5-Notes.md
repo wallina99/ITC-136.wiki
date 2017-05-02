@@ -42,5 +42,26 @@ vim sshd_config
 
   ls -ltra
 
+shift colon wq
+
+
+ifconfig | less     tells you what your IP address you have:
+insert snippet
+
+
+on windows, use Putty, and input the IP address above, and username and PW of the virtual machine
+
+to add a user, get in root directory:
+adduser  username and password.   others can log in   
+
+
+start a service:  system CTL start name-of-service
+status of a service:  system CTL status name-of-service
+how to configure a service:  go to config file for that service - in etc folder - then restart
+
+
+
+
+
 
 
