@@ -5,7 +5,8 @@ github lab - send a  link to new repository that was created in tutorial
 
 create 3 different users - 
 sudo su
-visudo  - check into syntax on how to set priveledges for each user added[How to use Visudo](https://maeks84.wordpress.com/2008/05/29/how-to-use-visudo/)
+visudo  - check into syntax on how to set priveledges for each user added   
+[How to use Visudo](https://maeks84.wordpress.com/2008/05/29/how-to-use-visudo/)
 
 
 etc/shadow   
