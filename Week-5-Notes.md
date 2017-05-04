@@ -6,6 +6,10 @@ github lab - send a  link to repository
 create 3 different users - 
 sudo su
 visudo  - check into syntax on how to set priveledges for each user added
+
+etc/shadow   
+[Info on password command](http://www.tldp.org/LDP/lame/LAME/linux-admin-made-easy/shadow-file-formats.html)
+
  
 
 
