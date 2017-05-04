@@ -12,7 +12,13 @@ sudo adduser user3
     
 password: password (for all 3 new users created)
 
+to connect to another 
+cortana - Putty
 
+logged in 3 other computers:
+172.31.83.139    quanh/12345       success
+172.31.83.151     user1/ubuntu      success 
+172.31.83.125    test1/password1     could not connect  
 
 ![Connect to Quanh's computer](https://github.com/wallina99/ITC-136/blob/master/quanh_connect.PNG)    ![Connect to Phillip's computer](https://github.com/wallina99/ITC-136/blob/master/philip_connect.PNG)
 
