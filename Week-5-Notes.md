@@ -1,3 +1,15 @@
+**5/4/2017**
+Ch 13   Users and Groups
+
+github lab - send a  link to repository
+
+create 3 different users - 
+sudo su
+visudo  - check into syntax on how to set priveledges for each user added
+ 
+
+
+
 **5/2/2017**
 
 Updating Github assignment - Do Hello World - create new repository   
