@@ -1,14 +1,18 @@
 **5/4/2017**
 Ch 13   Users and Groups
 
-github lab - send a  link to repository
+github lab - send a  link to new repository that was created in tutorial
 
 create 3 different users - 
 sudo su
-visudo  - check into syntax on how to set priveledges for each user added
+visudo  - check into syntax on how to set priveledges for each user added[How to use Visudo](https://maeks84.wordpress.com/2008/05/29/how-to-use-visudo/)
+
 
 etc/shadow   
-[Info on password command](http://www.tldp.org/LDP/lame/LAME/linux-admin-made-easy/shadow-file-formats.html)
+[Info on password command](http://www.tldp.org/LDP/lame/LAME/linux-admin-made-easy/shadow-file-formats.html)   
+
+man -k passwd     gives format of command
+man -k is useful 
 
  
 
