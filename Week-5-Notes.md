@@ -16,8 +16,26 @@ etc/shadow
 man -k passwd     gives format of command
 man -k is useful 
 
- 
+--------------------
 
+sudo adduser 'username'
+
+ to find out IP address:   
+sudo ifconfig
+
+to connect to another 
+cortana - Putty
+
+logged in 3 other computers:
+172.31.83.139    quanh/12345       success
+172.31.83.151     user1/ubuntu      success 
+172.31.83.125    test1/password1     could not connect   
+
+pkexec visudo 
+
+if you can't log into someone but can ping them:
+cd /etc/ssh
+vim sshd_config    edit line 52
 
 
 **5/2/2017**
