@@ -14,7 +14,9 @@ sudo adduser user3
 password: password (for all 3 new users created)
 
 to connect to another:   
-cortana - Putty
+In Windows....cortana - search for Putty, and type in the IP address of each of the machines you want to log into, and type the password when prompted.
+
+
  
 logged in 3 other computers:    
 172.31.83.139    quanh/12345       success   
