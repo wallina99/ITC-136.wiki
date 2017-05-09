@@ -2,17 +2,19 @@
 
 # Create 3 accounts on my virtual machine
 
-First configure your desktop so that others can connect via SSH:
+First configure your desktop so that others can connect via SSH:   
 sudo su  
-cd etc/ssh
+cd etc/ssh  
 apt-get install openssh-server  
 copy sshd_config to sshd_config.orig (just to make a back up) 
 vim sshd_config,   and edit line 52 - take out comment   
-restart the ssh service    system CTL restart sshd
+restart the ssh service    system CTL restart sshd   
 
 
-my IP: 172.31.83.102   
-found by typing in:   sudo ifconfig ![IP](https://github.com/wallina99/ITC-136/blob/master/IP.PNG)   
+My IP address: 172.31.83.102,    
+found by typing in:   sudo ifconfig 
+
+![IP](https://github.com/wallina99/ITC-136/blob/master/IP.PNG)   
 
 Added 3 users:   
 sudo adduser user1  
