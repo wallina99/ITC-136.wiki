@@ -12,7 +12,7 @@ restart the ssh service    system CTL restart sshd
 
 
 my IP: 172.31.83.102   
-found by typing in:   sudo ifconfig    
+found by typing in:   sudo ifconfig ![IP](https://github.com/wallina99/ITC-136/blob/master/IP.PNG)   
 
 Added 3 users:   
 sudo adduser user1  
