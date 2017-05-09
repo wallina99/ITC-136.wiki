@@ -8,7 +8,7 @@ cd etc/ssh
 apt-get install openssh-server  
 copy sshd_config to sshd_config.orig (just to make a back up) 
 vim sshd_config,   and edit line 52 - take out comment   
-restart the ssh service    system CTL restart sshd   
+restart the ssh service:     systemctl restart sshd   
 
 
 My IP address: 172.31.83.102,    
