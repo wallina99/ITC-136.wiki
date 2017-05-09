@@ -36,13 +36,14 @@ Type the username when 'login as:" is displayed.
 
 Type the password when prompted.   
 
-You are now connected to another classmate's machine!     exit from the machine and try another by repeating the above steps.   
+You are now connected to another classmate's machine!     
+Exit from the machine and try another by repeating the above steps.   
 
  
 I logged in 3 other computers:    
 172.31.83.139    quanh/12345       success   
-172.31.83.151     user1/ubuntu      success   
-172.31.83.125    test1/password1     could not connect     
+172.31.83.151    user1/ubuntu      success   
+172.31.83.125    test1/password1   could not connect     
 
 ![Connect to Quanh's computer](https://github.com/wallina99/ITC-136/blob/master/quanh_connect.PNG)    ![Connect to Phillip's computer](https://github.com/wallina99/ITC-136/blob/master/philip_connect.PNG)
 
