@@ -3,12 +3,12 @@
 # Create 3 accounts on my virtual machine
 
 First configure your desktop so that others can connect via SSH:   
-sudo su  
-cd etc/ssh  
-apt-get install openssh-server  
-copy sshd_config to sshd_config.orig (just to make a back up) 
-vim sshd_config,   and edit line 52 - take out comment   
-restart the ssh service:     systemctl restart sshd   
+* sudo su  
+* cd etc/ssh     go to the etc/ssh directory 
+* apt-get install openssh-server  - make sure the proper file is installed   
+* cp sshd_config to sshd_config.orig (just to make a back up in case something goes wrong)   
+* vim sshd_config    and edit line 52 - (take out comment)      
+* systemctl restart sshd    -  restart the ssh service:
 
 
 My IP address: 172.31.83.102,    
