@@ -1,5 +1,7 @@
 5/4/2017 - class excercise - create 3 users for other classmates to connect to, and connect to 3 of theirs
 
+# Create 3 accounts on my virtual machine
+
 my IP: 172.31.83.102   
 found by typing in:   sudo ifconfig    
 
@@ -11,6 +13,7 @@ sudo adduser user3
 password: password (for all 3 new users created).     These 3 accounts were given to 3 fellow students.   
 
 ----------------------
+# Log Into 3 Other Machines
 
 To connect to another classmate's computer:     
 In Cortana (Windows Search utility) - search for Putty, and run it.   
