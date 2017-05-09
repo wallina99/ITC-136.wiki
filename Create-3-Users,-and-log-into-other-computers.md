@@ -13,18 +13,20 @@ sudo adduser user3
         
 password: password (for all 3 new users created)
 
-to connect to another:   
-In Windows....cortana - search for Putty, and type in the IP address of each of the machines you want to log into, and 
-![putty](https://github.com/wallina99/ITC-136/blob/master/putty.PNG)  select 'Open'.
+To connect to another classmate's computer:     
+In Cortana (Windows Search utility) - search for Putty, and run it.   
+Type in the IP address of a machine you want to log into, and select 'Open'.     
+ 
+![putty](https://github.com/wallina99/ITC-136/blob/master/putty.PNG)
 
-type the username when 'login as:" is displayed.    
+Type the username when 'login as:" is displayed.    
 
-Then type the password when prompted.   
+Type the password when prompted.   
 
-You are now connected to another classmate's machine!  
+You are now connected to another classmate's machine!     exit from the machine and try another by repeating the above steps.   
 
  
-logged in 3 other computers:    
+I logged in 3 other computers:    
 172.31.83.139    quanh/12345       success   
 172.31.83.151     user1/ubuntu      success   
 172.31.83.125    test1/password1     could not connect     
