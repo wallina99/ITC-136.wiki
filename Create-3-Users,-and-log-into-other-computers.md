@@ -14,7 +14,10 @@ sudo adduser user3
 password: password (for all 3 new users created)
 
 to connect to another:   
-In Windows....cortana - search for Putty, and type in the IP address of each of the machines you want to log into, and type the password when prompted.
+In Windows....cortana - search for Putty, and type in the IP address of each of the machines you want to log into, and 
+![putty](https://github.com/wallina99/ITC-136/blob/master/putty.PNG)
+
+type the password when prompted.
 
 
  
