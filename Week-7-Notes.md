@@ -9,7 +9,8 @@ var/mail - mail accounts go here
 var/lock - 
 var/log -  cat auth.log 
 
-tty   pseudo terminals[tty and pty](https://unix.stackexchange.com/questions/21147/what-are-pseudo-terminals-pty-tty)
+tty   pseudo terminals   
+[tty and pty](https://unix.stackexchange.com/questions/21147/what-are-pseudo-terminals-pty-tty)
 
 pty - direct terminal connection   
 
