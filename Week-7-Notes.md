@@ -20,10 +20,10 @@ grep sudo auth.log
 lastlog  
 
 
+vim lab  
+end goal is to make a vim cheatsheet of key commands that are commonly used.  
+also open gedit to take notes, save to desktop on virtual machine.
 
-
-
-
-
+   
 
 
