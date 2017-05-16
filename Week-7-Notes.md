@@ -1,2 +1,26 @@
 **5/16/2017**
 
+user administration commands 
+homework is due tonight
+
+
+var directory  
+var/mail - mail accounts go here  
+var/lock - 
+var/log -  cat auth.log 
+
+tty   pseudo terminals[tty and pty](https://unix.stackexchange.com/questions/21147/what-are-pseudo-terminals-pty-tty)
+
+pty - direct terminal connection   
+
+grep sudo auth.log   
+[grep command examples](http://www.thegeekstuff.com/2009/03/15-practical-unix-grep-command-examples)
+
+
+
+
+
+
+
+
+
