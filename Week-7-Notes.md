@@ -51,7 +51,11 @@ the cheat sheet should be all of these basic commands plus a few others.
 search and replace      need to be in command mode...so first type ':'
 : %s/8/eight/gc        % indicates global, s is for search, replaces all 8's with eight's, global, confirmation   
 
- 
+paste    is a mode   
+:set paste      now if you go to insert mode, it will be insert (paste) mode 
+allows you to paste and retain formatted, a very useful tool  
+homework is to organize the information for the vim editor into a useful cheatsheet      
+
 
 intuitive for those familiar with scripting language sed should also be looked at  
 
