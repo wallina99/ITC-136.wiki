@@ -35,6 +35,18 @@ u  undo
 :split  filename to open an additional file  
 ctrl w-w   to move between windows  
 :hide  closes the window you a currently in  
+/string     for searching    and press 'n' to get to next occurrenc
+    for search and replace  
+
+modes:   
+i for insert mode     lower right hand corner shows you the mode you are in     
+ESC to get back out to command mode   
+
+writing a exiting - expand a bit on these commands   
+:wq!    :w    :wq    :q!  
+! is the force, so it will 
+
+the cheat sheet should be all of these basic commands plus a few others.   
 
 
 
