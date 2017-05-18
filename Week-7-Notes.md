@@ -35,7 +35,7 @@ u  undo
 :split  filename to open an additional file  
 ctrl w-w   to move between windows  
 :hide  closes the window you a currently in  
-/string     for searching    and press 'n' to get to next occurrenc
+/string     for searching    and press 'n' to get to next occurrence
     for search and replace  
 
 modes:   
@@ -47,6 +47,20 @@ writing a exiting - expand a bit on these commands
 ! is the force, so it will 
 
 the cheat sheet should be all of these basic commands plus a few others.   
+
+search and replace      need to be in command mode...so first type ':'
+: %s/8/eight/gc        % indicates global, s is for search, replaces all 8's with eight's, global, confirmation   
+
+ 
+
+intuitive for those familiar with scripting language sed should also be looked at  
+
+
+
+
+
+
+
 
 
 
