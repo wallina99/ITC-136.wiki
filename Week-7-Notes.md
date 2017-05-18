@@ -56,7 +56,8 @@ paste    is a mode
 allows you to paste and retain formatted, a very useful tool  
 homework is to organize the information for the vim editor into a useful cheatsheet    
        
-due on Monday -  5/22      
+due on Monday -  5/22  -  submit as a photo or a pdf - should be visual - not just a github page with the commands    
+fits on a page or less, be organized, needs to be an image, color is optional,    
 
 
 intuitive for those familiar with scripting language sed should also be looked at  
