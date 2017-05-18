@@ -4,9 +4,40 @@ continue with vi and vim so we can start writing scripts
 add extra commands as we wish to the cheat sheets
 
 difference between vi and vim
-vi is older - installed on all systems as a default   
+vi is older - installed on all systems as a default and minimalist-installs its very useful
 
+logging into virtual machine on the browser, just to use vi for a bit:  
 [bellard virtual machine](https://bellard.org/jslinux/)
+ implementation of busybox, small version of linux, runs in the memory camped in the browser.   
+will put you in this directory:   
+/var/root  
+cd ~  goes to the same place, so this is the home directory   
+hello.c   is a c program ...just prints 'hello world'   
+vi hello.c   
+type 'i' to type   (get out of command mode)   
+delete is 'dd'   
+shift 'u' is undo   
+esc : w q    write and save  
+tcc -o hello hello.c     defaults to a.out if you don't specify the file 'hello'  (this compiles hello.c and puts the result into a binary file called 'hello' that can be executed.    -o stands for output.
+hello is green meaning it is binary and it can be run by  ./hello    ./ means run in the current directory   
+
+most commands are very similar to vim
+
+command mode notes    use some of this for the vi lab writeup:
+how to get to command mode?   always in there initially, but if you go into insert mode, hit ESC to get back to command mode.   
+: is the start of most things in command mode  
+:wq for write in quit  
+:123   to go to line 123  
+:$  go to bottom of file  
+:    go to top of   
+dd to delete a line  
+u  undo   
+:split  filename to open an additional file  
+ctrl w-w   to move between windows  
+:hide  closes the window you a currently in  
+
+
+
 
  
 
