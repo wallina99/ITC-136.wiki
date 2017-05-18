@@ -1,3 +1,17 @@
+**5/18/2017  **
+continue with vi and vim so we can start writing scripts   
+
+add extra commands as we wish to the cheat sheets
+
+difference between vi and vim
+vi is older - installed on all systems as a default   
+
+[bellard virtual machine](https://bellard.org/jslinux/)
+
+ 
+
+
+
 **5/16/2017**
 
 user administration commands 
