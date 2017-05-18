@@ -54,7 +54,9 @@ search and replace      need to be in command mode...so first type ':'
 paste    is a mode   
 :set paste      now if you go to insert mode, it will be insert (paste) mode 
 allows you to paste and retain formatted, a very useful tool  
-homework is to organize the information for the vim editor into a useful cheatsheet      
+homework is to organize the information for the vim editor into a useful cheatsheet    
+       
+due on Monday -  5/22      
 
 
 intuitive for those familiar with scripting language sed should also be looked at  
