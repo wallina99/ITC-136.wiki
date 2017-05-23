@@ -34,7 +34,20 @@ PATH=......use the string you get in the echo command, and swap the order of the
 
 Writing a useful utility   
 
+free -m   
+me and swap both shown  
+free -h shows it better  
+free -mh | grep Mem: | awk '{print $7}'  
+memfree=$(free -mh | grep Mem: | awk '{print $7}')   
+echo $memfree  
 
+netstat | grep tcp  
+connections=$(netstat | grep tcp)
+echo $connections    
+
+now can import these new commands into a script   
+
+sudo vim /user/local/bin/stats
 
 
  
