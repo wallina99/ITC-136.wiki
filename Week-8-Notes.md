@@ -47,7 +47,9 @@ echo $connections
 
 now can import these new commands into a script   
 
-sudo vim /user/local/bin/stats
+sudo vim /user/local/bin/stats  
+add the definitions and make it executable 
+sudo chmod +x /user/local/bin/stats     
 
 
  
