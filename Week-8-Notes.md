@@ -5,7 +5,7 @@ echo $shell will tell you what
 df -h   shows you how much space you have  
 du   
 sudo du  
-diskused = $( df -h |grep "/dev/sda1" | awk '{print $5}') 
+diskused=$( df -h |grep "/dev/sda1" | awk '{print $5}') 
 to make diskused available elsewhere, export it  
 export diskused 
 env | less  
@@ -29,7 +29,13 @@ now typing 'andrew' will only run the file in the /usr/local/bin directory.
 echo $PATH  
 can change the path and it will run the other one  
 [PATH](http://www.linfo.org/path_env_var.html)  
-PATH=......use the string you get in the echo command, and swap the order of the /usr/local/bin and /usr/local/games occurrences...this will reset that PATH search order, and it will execute the file in the games directory first.   
+do this command:    
+PATH=......use the string you get in the echo command, and swap the order of the /usr/local/bin and /usr/local/games occurrences...this will reset that PATH search order, and it will execute the file in the games directory first.     NOTE: don't add any space between PATH and the '=' sign, or it won't work.    
+
+Writing a useful utility   
+
+
+
 
  
 
