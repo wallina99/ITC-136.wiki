@@ -28,7 +28,12 @@ now typing 'andrew' will only run the file in the /usr/local/bin directory.
 
 echo $PATH  
 can change the path and it will run the other one  
-[PATH](http://www.linfo.org/path_env_var.html)
+[PATH](http://www.linfo.org/path_env_var.html)  
+PATH=......use the string you get in the echo command, and swap the order of the /usr/local/bin and /usr/local/games occurrences...this will reset that PATH search order, and it will execute the file in the games directory first.   
+
+ 
+
+
 
 
 
