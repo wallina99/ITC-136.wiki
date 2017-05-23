@@ -15,7 +15,7 @@ bottom of this shows PATH.  in order for a program to be executable, it must be 
 **writing a script  **
 sudo vim /usr/local/bin/andrew  
 
-#! bin/bash  
+#! bin/bash  - tells what language to use  
 echo "This is /usr/local/bin/andrew"  
 esc, :wq 
 
@@ -39,24 +39,28 @@ me and swap both shown
 free -h shows it better  
 free -mh | grep Mem: | awk '{print $7}'  
 memfree=$(free -mh | grep Mem: | awk '{print $7}')   
-echo $memfree  
+echo $memfree   
+  
+users=$who
 
 netstat | grep tcp  
+
 connections=$(netstat | grep tcp)
 echo $connections    
 
-now can import these new commands into a script   
+now can import these new commands into a script call stats   
 
 sudo vim /user/local/bin/stats  
-add the definitions and make it executable 
-sudo chmod +x /user/local/bin/stats     
+add the definitions above and make it executable 
+sudo chmod +x /user/local/bin/stats   
 
+review  
 
- 
+redirect the output of a command to a file, use >>  
+can append or overwrite the file name 
 
-
-
-
+environmental variable -  UPPERCASE variable set by the system   
+how see current environmental variables:   env command
 
 
 
