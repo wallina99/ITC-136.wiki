@@ -1,0 +1,37 @@
+**5/23/2017**  
+Scripting
+usually in bsh    
+echo $shell will tell you what   
+df -h   shows you how much space you have  
+du   
+sudo du  
+diskused = $( df -h |grep "/dev/sda1" | awk '{print $5}') 
+to make diskused available elsewhere, export it  
+export diskused 
+env | less  
+bottom of this shows PATH.  in order for a program to be executable, it must be in your path   
+
+
+**writing a script  **
+sudo vim /usr/local/bin/andrew  
+
+#! bin/bash  
+echo "This is /usr/local/bin/andrew"  
+esc, :wq 
+
+can then execute this file by:   
+bash andrew  
+or do sudo chmod +x  /usr/local/bin/andrew    to make it excecutable, and can just type andrew  
+create the same andrew file in /usr/local/games directory.   and also make it executable    
+
+now typing 'andrew' will only run the file in the /usr/local/bin directory.    
+
+echo $PATH  
+can change the path and it will run the other one  
+[PATH](http://www.linfo.org/path_env_var.html)
+
+
+
+
+
+ 
