@@ -19,7 +19,11 @@ file system architecture
 do more scripting today   
 add colors, create an icon on your desktop   
 
-sudo vim /usr/local/bin/stats
+sudo vim /usr/local/bin/stats   
+
+http://misc.flogisoft.com/bash/tip_colors_and_formatting
+http://wiki.bash-hackers.org/scripting/style
+https://help.ubuntu.com/community/UnityLaunchersAndDesktopFiles
 
 
 
