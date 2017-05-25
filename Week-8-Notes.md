@@ -21,9 +21,13 @@ add colors, create an icon on your desktop
 
 sudo vim /usr/local/bin/stats   
 
-http://misc.flogisoft.com/bash/tip_colors_and_formatting
-http://wiki.bash-hackers.org/scripting/style
+http://misc.flogisoft.com/bash/tip_colors_and_formatting  
+http://wiki.bash-hackers.org/scripting/style   
 https://help.ubuntu.com/community/UnityLaunchersAndDesktopFiles
+  
+Here is a screenshot of the script 'stats' that was created and what it outputs:  
+
+
 
 
 
