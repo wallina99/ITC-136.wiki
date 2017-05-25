@@ -1,3 +1,24 @@
+**5/25/2017**
+
+Final  
+completely practical   
+hyper-v machine, set of steps of things to do, can use your notes, google, the book, etc  
+final on thursday of week 10 - have a few days to do it, but is done in class  
+
+certifications  
+work with servers vs work with desktops  
+server work is more competitive, pays more, andyou have more control, vs desktop work which is more barely-managed chaos.   
+linux+ redhat cert - 
+
+two remaining topics:   
+log files  
+file system architecture  
+
+do more scripting today   
+
+
+
+
 **5/23/2017**  
 Scripting
 usually in bsh    
