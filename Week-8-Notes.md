@@ -14,8 +14,12 @@ two remaining topics:
 log files  
 file system architecture  
 
-do more scripting today   
 
+
+do more scripting today   
+add colors, create an icon on your desktop   
+
+sudo vim /usr/local/bin/stats
 
 
 
