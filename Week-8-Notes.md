@@ -24,11 +24,21 @@ sudo vim /usr/local/bin/stats
 http://misc.flogisoft.com/bash/tip_colors_and_formatting  
 http://wiki.bash-hackers.org/scripting/style   
 https://help.ubuntu.com/community/UnityLaunchersAndDesktopFiles
+
+Used the first link above to get code for colors.  and created a script called colors by copying the 256 colors code, then made it executable by:  sudo chmod +x /usr/local/bin/colors, and ran it.   
+then could add commands to the 'stats' script as shown below to add color to the output.   
   
 Here is a screenshot of the script 'stats' that was created and what it outputs:  
 
 ![stats_snapshot](https://github.com/wallina99/ITC-136/blob/master/stats_screenshot.PNG)
 
+The 2nd link above goes into how to make your script code more readable  
+in general - want everything alighned to the left.   get rid of space, and add descriptive text in comments 
+
+on to the 3rd link.   launching things from the desktop  
+vim stats.desktop   and add the code from this website   
+moved it to usr/share/applications
+icon is now 
 
 
 **5/23/2017**  
