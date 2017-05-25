@@ -27,7 +27,7 @@ https://help.ubuntu.com/community/UnityLaunchersAndDesktopFiles
   
 Here is a screenshot of the script 'stats' that was created and what it outputs:  
 
-
+![stats_snapshot](https://github.com/wallina99/ITC-136/blob/master/stats_screenshot.PNG)
 
 
 
