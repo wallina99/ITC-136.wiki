@@ -4,7 +4,49 @@ conditional loops
 Why do we script?   
 repetitive commands made easier  
 automate, speeds up the process   
-don't want to automate everything of course  -  user specific tasks, privacy issues,  
+don't want to automate everything of course  -  user specific tasks, privacy issues, security considerations, exposure to the internet
+as far as security for scripts, restrict access, number of people, etc   
+
+VIM cheat sheets,  
+scripting  
+
+how to upload to github  
+
+conditionals  
+
+2 kinds of scripts :  
+1) take user input  
+   example: ones that need username and password, user knows something that you don't, games (guess a number)   
+2) do all work within the environment  
+example:  the system status script we made in class, doesn't need any input  
+
+**IF THEN LOOPS   **
+
+if [ expression 1 ]  
+then   
+   Statement(s) to be executed if expression 1 is true   
+elif [ expression 2 ]   
+then   
+   Statement(s) to be executed if expression 2 is true   
+elif [ expression 3 ]   
+then   
+   Statement(s) to be executed if expression 3 is true  
+else   
+   Statement(s) to be executed if no expression is true   
+fi
+  
+
+**FOR LOOPS  **  
+#!/bin/bash
+# Make a php copy of any html files
+for value in $1/*.html
+do
+cp $value $1/$( basename -s .html $value ).php
+done
+
+
+
+
 
 
 
