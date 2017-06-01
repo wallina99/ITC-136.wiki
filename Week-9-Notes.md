@@ -18,14 +18,13 @@ why ./ ?      to run in current directory
 
 
 if example  
-many different tests can be in the if [test] statement in the code 
+many different tests can be in the if [test] statement in the code   
 ! - means NOT (within an if statement)    
 
- 
-if [ -d /home/andrew ]; then
-echo "Cool, my user has a home"
-fi
-
+if [ -d /home/andrew ]; then   
+echo "Cool, my user has a home"   
+fi   
+  
 
 
 
