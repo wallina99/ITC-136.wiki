@@ -2,7 +2,7 @@
 
 made a file called example_for_loop in the ITC-136 directory (tied to github)
 made it executable by typing chmod +x example_for_loop
-executed it by typing ./example_for_loop
+executed it by typing ./example_for_loo
 
 **#!/bin/sh    **
 
@@ -10,6 +10,21 @@ executed it by typing ./example_for_loop
 **echo "There is a user called $user"    **
 **done   **
 
+comments 
+iterates over a large range   
+why ./ ?      to run in current directory
+.. goes up one level  
+. current directory  
+
+
+if example  
+many different tests can be in the if [test] statement in the code 
+! - means NOT (within an if statement)    
+
+ 
+if [ -d /home/andrew ]; then
+echo "Cool, my user has a home"
+fi
 
 
 
