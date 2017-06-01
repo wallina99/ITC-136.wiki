@@ -1,14 +1,14 @@
-**June 1 **
+# June 1
 
 made a file called example_for_loop in the ITC-136 directory (tied to github)
 made it executable by typing chmod +x example_for_loop
 executed it by typing ./example_for_loo
 
-**#!/bin/sh    **
+#!/bin/sh 
 
-**for user in $( cat /etc/passwd | awk -F ":" '{print }' ) ; do   **
-**echo "There is a user called $user"    **
-**done   **
+for user in $( cat /etc/passwd | awk -F ":" '{print }' ) ; do  
+echo "There is a user called $user"    
+done   
 
 comments 
 iterates over a large range   
@@ -29,7 +29,7 @@ fi
 
 
 
-
+# May 30
 
 How to write scripts and upload to github
 conditional loops  
