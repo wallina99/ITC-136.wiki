@@ -1,7 +1,7 @@
 
 As a group, we chose this script to work on as a team:
 
-Where am I and what is going on?: Write a script that will print your (the user's) location, username, uid, sudo privileges, and a list of all processes the user is running
+**Where am I and what is going on?: Write a script that will print your (the user's) location, username, uid, sudo privileges, and a list of all processes the user is running**
 
 Roles: 
 Mark - Documentation  
@@ -9,8 +9,8 @@ Quanh and Andrew - coders and research
 James - repository control  
   
 
-Here is the link to our script in github Scripting Lab 2
-[Scripting Lab 2](https://github.com/quanh206/ITC-136/blob/master/script_lab.sh)
+Here is the link to our script in github:    
+[Scripting Lab 2](https://github.com/quanh206/ITC-136/blob/master/script_lab.sh)   
 
 #!/bin/bash
 
