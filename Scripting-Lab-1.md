@@ -2,7 +2,7 @@ Scripting Assignment 1 - Create a script named 'stats', upload it to github alon
 
 Add links here to 'stats' script, 'stats.desktop' file, and the .png file/icon for my 'stats.desktop'file:   
 [stats](https://github.com/wallina99/ITC-136/blob/master/stats)   
-'stats.desktop'  
+[stats.desktop](https://github.com/wallina99/ITC-136/blob/master/stats.desktop)  
 [stats_icon.png](https://github.com/wallina99/ITC-136/blob/master/stats_icon.png)   
 
 Create the stats script using VIM.  Use the /usr/local/bin directory:    
