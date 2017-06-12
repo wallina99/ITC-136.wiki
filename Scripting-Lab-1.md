@@ -6,7 +6,7 @@ Here are the github links to the 'stats' script, the 'stats.desktop' file, and t
 * [stats.desktop](https://github.com/wallina99/ITC-136/blob/master/stats.desktop)  
 * [stats_icon.png](https://github.com/wallina99/ITC-136/blob/master/stats_icon.png)   
 
-**The Steps needed**
+**The Steps needed**    
 Create the stats script using VIM.  Use the /usr/local/bin directory:    
 sudo vim /usr/local/bin/stats 
 
