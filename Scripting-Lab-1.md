@@ -4,10 +4,7 @@ Add links here to 'stats' script, 'stats.desktop' file, and the .png file/icon f
 'stats'  
 'stats.desktop'  
 'icon.png'  
- 
-Also have a link available of a screenshot of what it looks like on Ubuntu   [Stats File On Ubuntu ](https://github.com/wallina99/ITC-136/blob/master/stats_screenshot.PNG)
- 
- 
+
 Create the stats script using VIM.  Use the /usr/local/bin directory:    
 sudo vim /usr/local/bin/stats 
 
@@ -21,3 +18,10 @@ The stats.desktop file must also be made executable:
 sudo chmod +x stats.desktop
 
 A .png image is then found, and placed in the home/itc-136/Pictures directroy.  This does not need to be made executable
+
+ 
+Here is what the output looks like when running from the terminal:   [Stats File On Ubuntu ](https://github.com/wallina99/ITC-136/blob/master/stats_screenshot.PNG)
+ 
+ 
+
+
