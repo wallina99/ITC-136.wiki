@@ -22,7 +22,8 @@ sudo chmod +x stats.desktop
 A .png image is then found, and placed in the home/itc-136/Pictures directroy.  This does not need to be made executable
 
  
-Here is what the output looks like when running from the terminal:   [Stats File On Ubuntu ](https://github.com/wallina99/ITC-136/blob/master/stats_screenshot.PNG)
+Here is what the output looks like when running the stats script from the terminal:   [Stats File On Ubuntu ](https://github.com/wallina99/ITC-136/blob/master/stats_screenshot.PNG)   
+Note, it is run by typing './stats'
  
  
 
