@@ -5,7 +5,7 @@ Add links here to 'stats' script, 'stats.desktop' file, and the .png file/icon f
 'stats.desktop'  
 'icon.png'  
  
-Also have a link available of a screenshot of what it looks like on Ubuntu
+Also have a link available of a screenshot of what it looks like on Ubuntu   [Stats File On Ubuntu ](https://github.com/wallina99/ITC-136/blob/master/stats_screenshot.PNG)
  
  
 Create the stats script using VIM.  Use the /usr/local/bin directory:    
