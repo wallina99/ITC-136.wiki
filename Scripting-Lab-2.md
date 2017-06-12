@@ -1,8 +1,8 @@
 
-As a group, we chose this script to work on as a team:
+As a group, we chose this script to work on as a team:  
 **Where am I and what is going on?: Write a script that will print your (the user's) location, username, uid, sudo privileges, and a list of all processes the user is running**
-
-**Group Roles:   **
+  
+**Group Roles:**
 Mark - Documentation  
 Quanh and Andrew - coders and research  
 James - repository control  
