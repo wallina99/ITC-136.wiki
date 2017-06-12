@@ -1,13 +1,12 @@
 Scripting Lab 1  
-Create a script named 'stats', upload it to github along with its associated stats.desktop and icon files.   Also document file actions needed to make it a working icon on the Ubuntu virtual machine desktop environment.  This includes whether files should be executable, and what locations the files need to be stored at to allow Ubuntu to use them.
-
-
+Create a script named 'stats', upload it to github along with its associated stats.desktop and icon files.   Also document the actions needed to create a functional icon on the Ubuntu virtual machine's desktop environment.  This includes making files that should be executable, and what locations the files need to be stored at to allow Ubuntu to use them.
 
 Here are the github links to the 'stats' script, the 'stats.desktop' file, and the .png file (icon):   
 * [stats](https://github.com/wallina99/ITC-136/blob/master/stats)   
 * [stats.desktop](https://github.com/wallina99/ITC-136/blob/master/stats.desktop)  
 * [stats_icon.png](https://github.com/wallina99/ITC-136/blob/master/stats_icon.png)   
 
+**The Steps needed:  **
 Create the stats script using VIM.  Use the /usr/local/bin directory:    
 sudo vim /usr/local/bin/stats 
 
