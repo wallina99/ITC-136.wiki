@@ -11,7 +11,7 @@ James - repository control
 Here is the link to the latest script in github:    
 [Scripting Lab 2](https://github.com/quanh206/ITC-136/blob/master/script_lab.sh)   
 
-And a snapshot of the in-work script to see it more easily:    
+Here is a snapshot of the in-work script (script_lab) to see it more easily, followed by a description of the script structure:    
 
 #!/bin/bash     
 
