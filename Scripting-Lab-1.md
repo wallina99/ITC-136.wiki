@@ -1,9 +1,9 @@
 Scripting Assignment 1 - Create a script named 'stats', upload it to github along with it's associated stats.desktop and icon files.   Also document file actions including whether files should be executable, and what locations the files need to be stored at to be used properly by Ubuntu.
 
 Add links here to 'stats' script, 'stats.desktop' file, and the .png file/icon for my 'stats.desktop'file:   
-'stats'  
+[stats](https://github.com/wallina99/ITC-136/blob/master/stats)   
 'stats.desktop'  
-[stats_icon.png](https://github.com/wallina99/ITC-136/blob/master/stats_icon.png)
+[stats_icon.png](https://github.com/wallina99/ITC-136/blob/master/stats_icon.png)   
 
 Create the stats script using VIM.  Use the /usr/local/bin directory:    
 sudo vim /usr/local/bin/stats 
